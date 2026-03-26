@@ -1,4 +1,4 @@
-# CIFAR-10 Image Classification: A Transfer Learning Approach with ResNet50
+# CIFAR-10 Image Classification: A Transfer Learning Approach with VggNet16
 
 ![Project Banner](./reports/image-1.png)
 
